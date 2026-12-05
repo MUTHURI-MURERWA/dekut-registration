@@ -28,7 +28,7 @@ Open the folder in Android Studio, sync Gradle, run on a phone/emulator.
 2. Airplane mode ON: register another student → banner turns red; console does NOT show it.
 3. Airplane mode OFF: banner turns green → the node appears in the console by itself.
 
-## Data model
+> ## Data model
 ```
 students/{idNo}  fullNames, idNo, regNo, gender, course, department, status, receipt
 books/{idNo}/{pushId}  isbn, author, title, dateBorrowed, dateReturn, studentId
