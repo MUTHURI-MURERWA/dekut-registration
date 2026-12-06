@@ -23,7 +23,17 @@ Then paste the **stkPush** URL into `app/src/main/java/com/dekut/register/Config
 ## 3. Run
 Open the folder in Android Studio, sync Gradle, run on a phone/emulator.
 
-## 4. Demo script (database marks)
+## 4. Application modules
+
+| Module | Description |
+|---|---|
+| Student Registration | Student details, course and department selection |
+| Library | Book borrowing and return records |
+| Hostel | Hostel and room selection |
+| Payments | M-Pesa STK Push integration |
+| Registration Summary | Student registration and payment details |
+
+## 5. Demo script (database marks)
 1. Online: register a student → show the node appear in the Firebase console.
 2. Airplane mode ON: register another student → banner turns red; console does NOT show it.
 3. Airplane mode OFF: banner turns green → the node appears in the console by itself.
