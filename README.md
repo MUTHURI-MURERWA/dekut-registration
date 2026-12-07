@@ -4,7 +4,7 @@ Java · Android Studio · Firebase Realtime Database · M-Pesa Daraja STK Push
 
 ## 1. Firebase setup
 
-1. Firebase console → create a project → **Add Android app** with package `com.dekut.register`.
+1. Firebase console → create a project → **Add Android app** ĥwith package `com.dekut.register`.
 2. Download `google-services.json` and put it in `app/`.
 3. Build → **Realtime Database** → Create database → start in test mode (or paste `database.rules.json`).
    NOTE: these rules are open for the demo only – anyone could read/write. Tighten before real use.
@@ -36,6 +36,7 @@ Open the folder in Android Studio, sync Gradle, run on a phone/emulator.
 | Registration Summary | Student registration and payment details |
 
 ## 5. Demo script (database marks)
+
 1. Online: register a student → show the node appear in the Firebase console.
 2. Airplane mode ON: register another student → banner turns red; console does NOT show it.
 3. Airplane mode OFF: banner turns green → the node appears in the console by itself.
