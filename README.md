@@ -11,6 +11,7 @@ Java · Android Studio · Firebase Realtime Database · M-Pesa Daraja STK Push
 
 ## 2. M-Pesa backend (Cloud Functions)
 ```
+
 npm i -g firebase-tools && firebase login && firebase use <project-id>
 cd functions && npm install && cp .env.example .env     # fill in Daraja keys
 firebase deploy --only functions                        # copy the mpesaCallback URL into .env
