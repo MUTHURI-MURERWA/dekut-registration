@@ -17,6 +17,7 @@ cd functions && npm install && cp .env.example .env     # fill in Daraja keys
 firebase deploy --only functions                        # copy the mpesaCallback URL into .env
 firebase deploy --only functions                        # deploy again so the callback URL is picked up
 ```
+
 Cloud Functions need the Blaze (pay-as-you-go) plan. Any other host (Render, a Node server) also works – the
 code is plain Node 20.
 
