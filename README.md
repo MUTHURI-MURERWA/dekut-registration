@@ -23,6 +23,7 @@ code is plain Node 20.
 Then paste the **stkPush** URL into `app/src/main/java/com/dekut/register/Config.java`.
 
 ## 3. Run
+
 Open the folder in Android Studio, sync Gradle, run on a phone/emulator.
 
 ## 4. Application modules
