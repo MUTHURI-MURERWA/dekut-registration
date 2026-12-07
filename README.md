@@ -3,6 +3,7 @@
 Java · Android Studio · Firebase Realtime Database · M-Pesa Daraja STK Push
 
 ## 1. Firebase setup
+
 1. Firebase console → create a project → **Add Android app** with package `com.dekut.register`.
 2. Download `google-services.json` and put it in `app/`.
 3. Build → **Realtime Database** → Create database → start in test mode (or paste `database.rules.json`).
